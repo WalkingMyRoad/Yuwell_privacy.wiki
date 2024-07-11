@@ -130,7 +130,7 @@ We will sign strict confidentiality agreements and information protection agreem
 > * Changes in the responsible department for handling user information security, contact information and channel for complaint;
 > * High risks indicated in the user information security impact assessment report.
 10. **Contact Method**
-* If you have any questions or suggestions about the Statement and Policy or our practice and operation of this privacy policy, you can contact the Anytime Customer Service Center by calling (+86) 400-8682223 or sending email to helpdesk@yuwell.com.cn.
+* If you have any questions or suggestions about the Statement and Policy or our practice and operation of this privacy policy, you can contact the Anytime Customer Service Center by calling (+86) 400-8682223 or sending email to helpdesk@yuyue.com.cn
 11. **Retention Period**
 * We process your personal data as long as you do not cancel your account; But the retention period will not exceed two years. If a valid deletion request is made, we will, without exception, take the necessary measures to ensure that your personal records are erased from the backup system and real-time system or your account is completely cancelled.
 12. **Dispute Settlement**
