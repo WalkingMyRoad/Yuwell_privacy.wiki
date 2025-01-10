@@ -1,137 +1,243 @@
-# gLegal Statement and Privacy Policy
-### Updated Date:   07,2024
-### Effective Date:   06,2023
-### **[Reminders]**
-* Your trust is very important to us. We are well aware of the importance of user information security. We will take security protection measures in accordance with laws and regulations to keep user information secure and controllable. In view of this, Nanjing Yuwell Software Technology Co., Ltd. (hereinafter referred to as "we" or "us") formulates the Legal Statement and Privacy Policy (hereinafter referred to as "the Statement and Policy"). We hereby remind you that you can only use relevant products and services after confirming that you fully understand and agree to the Legal Statement and Privacy Policy. Once you start to use our service, it is deemed that you have accepted and acknowledged the Statement and Policy. If you do not agree to the above terms, do not click the "Accept/OK" button and do not access the software.
-* If you have any questions, comments or suggestions about the Statement and Policy, you can contact the Anytime Customer Service Center by calling (+86) 400-8682223 or sending email to helpdesk@yuyue.com.cn.
-### I.	Definition
-* According to the EU General Data Protection Regulation (GDPR), personal information refers to any information related to an identified or identifiable natural person ("data subject"), and an identifiable natural person refers to a person who can be directly or indirectly identified by referring to his/her name, ID number, location data, online identifier or one or more factors specific to the physical, physiological, genetic, psychological, economic, cultural or social status of the natural person. Personal information in this privacy policy is your personal information that we collect, transmit, store, use and share for the purpose of providing services to you.
-* Business data, unlike personal information refers to the data that you upload, download, store and process by using our service.
-### II.	Legal Statement
-1. Rights
-* Our logo, "Yuwell" (Chinese characters and English letters) and other characters, graphics and their combinations, as well as our other identifiers, emblems, the names of our services are registered trademarks of us and Jiangsu Yuwell Medical Equipment & Supply Co., Ltd. in China and other countries. Without our written authorization, no one is allowed to display, use or otherwise process them (including but not limited to copying, spreading, displaying, mirroring, uploading or downloading), or show others that you have the right to display, use or otherwise process them.
-* The intellectual property rights of all our products, services, technologies and applications (hereinafter referred to as "technical services") are owned by us or the right holders.
-* Unless otherwise stated, we own all rights (including but not limited to copyright, trademark right, patent right, trade secret and all other related rights) of the published documents and other information (including but not limited to words, graphics, pictures, photos, audio, video, icons, colors, layout and electronic documents) in the software. Without our permission, no one may use the above contents (including but not limited to monitoring, copying, broadcasting, displaying, mirroring, uploading and downloading any contents in our software through programs or devices). If you are authorized to browse, copy, print and disseminate information in our software, such information shall not be used for commercial purposes, and all information content and any part thereof must include this statement of rights.
-2. Responsibility
-* We hereby remind you that, during the use of our services, you shall abide by the laws of the People's Republic of China, shall not endanger network security, and shall not use our services to engage in activities that violate the reputation, privacy, intellectual property rights and other legitimate rights and interests of others. Notwithstanding the foregoing, we are not responsible for the purposes for which you use our services.
-3. Protection of Property Rights
-* We respect intellectual property rights, and oppose and crack down on infringement of intellectual property rights. If any organization or individual believes that the content of our client page may violate their legitimate rights or interests, they can submit a written notice of rights to us, and we will deal with it as soon as possible according to law after receiving the notification of the intellectual property right holder.
-### III.	Privacy Policy
-* Nanjing Yuwell Software Technology Co., Ltd. (hereinafter referred to as "we" or "us") respects and protects user information, and will treat such information with a high degree of diligence and prudence. When you use the services we provide, we will collect, process and disclose your information in accordance with this privacy policy. We want to give you a clear picture of how we handle your personal information through this privacy policy, so we suggest that you read this privacy policy in its entirety to help you understand how to protect your privacy.
-* If you have any questions, comments or suggestions, please contact us through various contact methods we provide.
-* This policy will help you understand the following:
-> 1. Scope of Application
-> 2. Collection and Use of User Information
-> 3. Sharing, Transfer and Public Disclosure of User Information
-> 4. User Information Management and Subject Rights
-> 5. Cookies and Similar Technologies
-> 6. Personal Information Security
-> 7. Self-startup and Associated Startup Description
-> 8. Protection of Minors
-> 9. Update of Privacy Policy
-> 10. Contact Method
-> 11. Retention Period
-> 12. Dispute Settlement
+# **Anytime Privacy Policy**
 
-1. **Scope of Application**
-* This privacy policy only applies to your use of our services, which include providing you with access to a Bluetooth transmitter, collecting transmitter data, and viewing glucose data and charts.
-* This privacy policy does not apply to services provided to you by other third parties. For example, if our third-party service provider relies on our platform to provide services to you, the information you provide to the service provider does not apply to this privacy policy.
+Update Date: January 10, 2025
 
-2. **Collection and Use of User Information**
-* Member information
-> * If you have registered an account of Anytime application, you can use this account to log in to our service. If you log in to our service through the account of Anytime application, the registration information (mobile phone number/email address) of your account will be synchronized to us.
-* Providing you with technical services
-> The information you provide to us includes:
-> * The information you submitted when you created an account of Anytime application may include nickname, mobile phone number, height, weight and date of birth.
-> * The information recorded in the Anytime application may include diet, exercise, medication, insulin and remarks.
+Dear users, Zhejiang POCTech Co.,Ltd., (hereinafter referred to as "Zhejiang POCTech" or "we") as data controller, attach great importance to the protection of your personal data, and when you access and use the Yuwell Anytime application (hereinafter referred to as the "App" or "Anytime") developed and operated by us, we will protect your personal data in accordance with this privacy Policy (hereinafter referred to as the "Policy") 
 
-> The information we collect when you use the service
-> * Equipment usage information: We will receive and record the relevant information of the equipment you use according to the specific permissions you enabled during the installation and use of the software, such as the equipment information after connecting Bluetooth, including equipment parameters, unique equipment identifiers and the software and hardware characteristic information, as well as the Bluetooth connection and disconnection data (if applicable). For Anytime users who use Android devices, Android 6.0 and above systems require permissions for location services to connect applications with Bluetooth devices. We will not use personal information generated by Google Location Service beyond the use scope agreed in this Agreement.
-> * Log information: When you use the services provided by our mobile application or computer client, we will automatically collect details of your use of our services and save them as relevant web logs. For example, the content you search for and query, IP address, browser type, language used, date and time of visit, and history of the web pages you visited.
-> * Equipment health information, such as glucose data, blank current, working current and sensor temperature.
 
-> User's biological trajectory information: trajectory information for sliding, clicking and movement of mouse generated by the user during the operation verification; After desensitization, the information is used to establish simulation, violence and forgery trajectory recognition models and realize traffic anti-fraud technology.
 
-> Application installation list information: In order to provide you with intelligent authentication service, we need to use this information to identify the user application environment, and help your website and application identify and intercept the batch automation operation of machine programs.
-> * As an Anytime application user, you can customize the profile photo. After you enable the camera and picture/file access permissions, we will get your photo information through your device camera or access the photo information uploaded in your album (photo gallery).
-> * Please note that a specific natural person cannot be identified through the separate equipment information and equipment operation information. If we combine this kind of non-personal information with other information to identify a specific natural person, or combine it with personal information, during the combined use, this kind of non-personal information will be considered as personal information, and we will anonymize and de-identify this kind of personal information unless authorized by you or otherwise stipulated by laws and regulations.
-* We use the user information you submitted and we collected for the following purposes:
-> * We provide, maintain or improve services to you;
-> * We promote and introduce products to you under the premise of laws and regulations;
-> * We may use your personal information to prevent, detect and investigate fraud, security violations, illegality or violations of agreements, policies or rules with us or our affiliates.
-> * We may combine information from one service with information from other services to provide services for you.
-> * Other uses with your permission.
+This Policy is designed to help you understand what personal data we collect, why we collect it, and how we protect it. We will collect and process your personal data in accordance with the *General Data Protection Regulation* ("GDPR"),and other relevant laws and regulations and provide services to you.
 
-3. **Sharing, Transfer and Public Disclosure of User Information**
-* Sharing
-> We will not share your user information with other organizations and individuals, except in the following circumstances:
-> * Sharing with explicit consent: After obtaining your explicit consent, we will share your user information with other parties;
-> * Sharing under legal circumstances: We may share your user information with others in accordance with laws and regulations, litigation, arbitration, or legal requirements of administrative and judicial authorities;
-> * Sharing with authorized partners: We may entrust trusted partners to provide services, so we may share some of your personal information with our partners to provide better customer service and optimize the user experience. We will only share your user information for legal, legitimate, necessary, specific and explicit purposes, and will only share user information necessary to provide services. Our partners have no right to use the shared user information for any other purpose. 
-We will sign strict confidentiality agreements and information protection agreements with the companies, organizations and individuals with whom we share user information, requiring them to process user information in accordance with our instructions, this privacy policy and any other relevant confidentiality and security measures.
-* Transfer
-> We will not transfer your user information to any company, organization or individual, except in the following circumstances:
-> * Transfer with explicit consent: After obtaining your explicit consent, we will share your user information with other parties;
-> * In the event of a merger, acquisition or bankruptcy liquidation between us and other legal entities, or other circumstances involving a merger, acquisition or bankruptcy liquidation, if the transfer of user information is involved, we will require new companies and organizations that hold your user information to continue to be bound by this policy. Otherwise, we will require the companies, organizations and individuals to seek authorization from you again. we will require the company, organization and individual to seek authorization from you again.
-* Public disclosure
-> We will only publicly disclose your user information under the following circumstances:
-> * We may publicly disclose your user information with your explicit consent or based on your active choice;
-> * We may disclose your user information in accordance with applicable laws or our relevant agreements and rules to protect the personal and property security of users of our platform and its affiliated companies or the public from infringement.
-* Exceptions for sharing, transferring, and publicly disclosing user information with prior authorization and consent
-> In the following cases, sharing, transferring and publicly disclosing your user information do not require your prior authorization and consent:
-> * Information related to national security and national defense security;
-> * Information related to public security, public health and major public interests;
-> * Information related to criminal investigation, prosecution, trial and enforcement of the judgment;
-> * Situation where it is for the protection of your or other individuals' life, property and other major legitimate rights and interests and it is difficult to obtain the consent of the person;
-> * Personal information that you disclose to the public by yourself;
-> * Personal information collected from legally publicly disclosed information, such as legal news reports, government information publicity and other channels.
-4. **User Information Management and Subject Rights**
-* Access to personal information
-> After you complete the account registration and login of the platform and perform reasonable and necessary identity verification, you may consult, modify and delete the personal information you have submitted to the platform software and related services. 
-* Modification/deletion of personal information
-> You can modify your personal information and clear the data stored locally in this platform application by using the edit/delete function on the settings page, clearing cache, uninstalling this platform application and contacting our customer service staff. 
-* Access of privacy policy
-> You can view this privacy policy on the registration page, at the bottom of My - Settings page or on My - Settings - About page. 
-* Withdrawal of your authorization
-> If you want to change the authorization of relevant permissions (such as location, camera, photo album, microphone), you can modify it through your hardware ventilator or operate it in the related function setting interface of this product (or service). You can also permanently withdraw all authorization for us to continue collecting and using your personal information by canceling your account. 
-* You can request us to delete user information in the following cases:
-> * Our processing of user information violates laws or regulations;
-> * We collect and use your user information without your explicit consent as required;
-> * Our processing of user information seriously violates the agreement with you. 
-> For security purposes, you may need to provide a written request or otherwise prove your identity. We may ask you to verify your identity before processing your request.
-* Cancellation of the account
-> You can cancel your account in [Anytime App - Left Pull Menu - About - Cancel]. Once your account is cancelled, the relevant agreements and other documents of rights and obligations that you have signed with us will be terminated accordingly (unless it is agreed to continue to take effect or otherwise stipulated by law).
-5. **Cookies and Similar Technologies**
-* To ensure normal operation and an easier access experience for you, we store small data files called cookies on your client. Cookie usually contains identifiers, site names, and some numbers and characters. We can only read the cookies we provide.
-* With the help of cookies, you can store your preferences. The next time you visit, we will show you the information you need.
-* You can manage cookies according to your preferences, and you can also clear all cookies saved on your mobile device. However, if you do so, you will need to change the user settings every time you access our software.
-* In addition to cookies, we also use other similar technologies such as beacons and pixel tags in software.
-6. **Personal Information Security**
-* We attach great importance to your information security. We strive to take all reasonable physical, electronic and administrative security measures to protect your user information from unauthorized access, public disclosure, use, modification, damage or loss. We will use encryption technology to improve the security of user information, use trusted protection mechanisms to prevent malicious attacks on user information, deploy access control mechanisms to ensure that only authorized personnel can access user information, and hold security and privacy protection training courses to enhance employees' awareness of the importance of protecting user information.
-* We will take reasonable and feasible measures and do our best to avoid collecting irrelevant and unnecessary user information. We will only retain your user information for as long as necessary to achieve the purposes described in this policy, unless an extension of the retention period is required by mutual agreement or permitted by law. We will delete or anonymize your personal information after the above-mentioned user information retention period has expired.
-* In the event of an unfortunate user information security incident (leakage, loss, etc.), we will inform you of the following in a timely manner in accordance with the requirements of laws and regulations: the basic situation and possible impact of the security incident, the disposal measures we have taken or will take, the suggestions on your own risk prevention and mitigation, and the remedial measures for you. We will inform you about the incident in time by email, letter, telephone, push notification, etc. When it is difficult to inform the user information subject one by one, we will make an announcement in a reasonable and effective way.
-* At the same time, we will report the disposal of user information security incidents in accordance with the requirements of the regulatory authorities.
-* If our products and services stop operating, we will take reasonable measures to protect the security of your user information, including stopping the activities of collecting user information in time. The notice of cessation of operation will be notified to the users in the form of one-by-one service or announcement and the personal information held will be deleted or anonymized.
-* If we use user information beyond the stated purpose of collecting user information or beyond the scope of direct or reasonable association, we will inform you again and obtain your express consent.
-7. **Self-startup and Associated Startup Description**
-* In order to ensure that the application can normally receive JPush messages when it is closed or running in the background, it is necessary to enable self-startup function. There will be a certain frequency of broadcasting through the system to wake up the self-startup or associated startup behavior of the application, which is necessary for realizing functions and services. 
-* When you open the content push message, after receiving your explicit consent, the relevant content will be redirected to open, and there will be no self-startup or associated startup without your consent.
-8. **Protection of Minors**
-* We attach importance to the protection of minors' personal information. If you are a minor, we suggest that your guardian read this privacy policy carefully and use our service or provide information to us with your guardian's consent.
-9. **Update of Privacy Policy**
-* Our privacy policy may be revised.
-* Without your explicit consent, we will not restrict your rights under this privacy policy. We will post any revisions to the privacy policy on a dedicated page.
-* We will also provide more prominent notice of major revisions (We will notify the revision of some services through publicity and explain the specific changes to the privacy policy).
-* Significant changes referred to in this policy include but are not limited to:
-> * Significant changes to our service model, such as the purpose of processing user information, the type of user information processed, and the way user information is used;
-> * Significant changes in the control and organizational structure, such as change of owner caused by business adjustment, bankruptcy or merger;
-> * Changes in the main objects of user information sharing, transfer or public disclosure;
-> * Significant changes in your right to participate in user information processing and in the way you exercise it;
-> * Changes in the responsible department for handling user information security, contact information and channel for complaint;
-> * High risks indicated in the user information security impact assessment report.
-10. **Contact Method**
-* If you have any questions or suggestions about the Statement and Policy or our practice and operation of this privacy policy, you can contact the Anytime Customer Service Center by calling (+86) 400-8682223 or sending email to helpdesk@yuyue.com.cn
-11. **Retention Period**
-* We process your personal data as long as you do not cancel your account; But the retention period will not exceed two years. If a valid deletion request is made, we will, without exception, take the necessary measures to ensure that your personal records are erased from the backup system and real-time system or your account is completely cancelled.
-12. **Dispute Settlement**
-* If there is any dispute or controversy arising from the content of this Agreement or its implementation, you and we shall try their best to settle it through friendly negotiation. If the negotiation fails, either party may file a lawsuit with the people's court of the place where Nanjing Yuwell Software Technology Co., Ltd. is located.
+
+
+**Before you use Anytime, please be sure to read and understand this Policy carefully and completely, especially the bold and/or underlined parts. If you wish to use the services provided by the App, please express your explicit consent to this Policy by clicking "Read and Agree", otherwise, please do not use the App or provide us with your personal data.**
+
+
+
+If you have any questions, comments or suggestions about this Policy, you can contact Customer Service Center in **helpdesk@yuyue.com.cn** or contact Data Protection Officer in **zhangxiaoyu@yuyue.com.cn** by email.
+
+ 
+
+**✧ Related Definitions：**
+
+1. **Personal Data**: Any data relating to an identified or identifiable natural person (data subject); an identifiable natural person is one who can be identified, directly or indirectly, in particular by means of an identifier such as a name, an identification number, location data, an online identifier or to one or more factors specific to the physical, physiological, genetic, mental, economic, cultural or social identity of that natural person. The personal data in this Policy refers to your personal data that we collect, store, transmit and use in order to provide services to you.
+2. **Continuous Glucose Monitoring ("CGM") System** ("product") : A monitoring technology that monitors glucose concentrations in subcutaneous tissue fluid through a glucose sensor to reflect glucose ("blood glucose") level. With Yuwell Anytime app, transmitter, and sensor as the main components.
+3. **Anytime**: The Yuwell Anytime app, a blood glucose data collection and analysis platform developed and operated by Zhejiang POCTech Co.,Ltd..
+4. **Sensor**: Medical detector for monitoring blood glucose concentration by subcutaneous tissue fluid of users.
+5. **Transmitter**: The device collect the biological signal generated by the sensor, convert it into blood glucose data and send it to Anytime via Bluetooth.
+6. **User**: The natural person who meets the qualification requirements of Anytime users and registers and logs in to the Anytime account through the designated method.
+7. **Company Group**: The company group composed of the parent company of Zhejiang POCTech Co.,Ltd. and its subsidiaries and branches.
+8. **Distributor**: The organization that sells our products to you.
+
+ 
+
+This Policy will help you understand the following:
+
+1. Scope of Application
+2. How to Collect and Use Personal Data 
+3. How to Share and Transfer Personal Data
+4. Retention Period of Personal Data
+5. How to Protect the Security of Personal Data
+6. Protection of Minors' Personal Data
+7. Your Privacy Rights
+8. How to Contact Us
+9. Update the Privacy Policy
+
+ 
+
+**1.** **Scope of Application**
+
+1.1 As an integral part of the CGM system manufactured by Zhejiang POCTech Co.,Ltd., this App can be used to continuously record, analyze and share your blood glucose levels. **This Policy only applies to you when you use the product or service of this App, including collecting blood glucose data with sensor and transmitter, viewing blood glucose data and charts, etc.**
+
+1.2 This Policy does not apply to services provided to you by third-party. For example, if our third-party service provider provides services to you through our the App, **the data you provide to the service provider does not apply to this Policy.**
+
+1.3 The App may contain links to third-party website. Any access to and use of such linked website is not governed by this Policy, but rather by the privacy policy of such third-party website. **We are not responsible for the data practice of such third-party website.**
+
+ 
+
+**2. How to Collect and Use Personal Data** 
+
+Based on your explicit consent, in order to provide you with the product and service, we collect and use the following personal data after taking appropriate security measures. You should provide us with accurate personal data, otherwise you will not be able to use the corresponding products or services accurately.
+
+2.1 We collect and use the following personal data: 
+
+2.1.1 Data you provide directly to us
+
+**(a) Account Information**
+
+We will collect your **email address and registration password** and send a verification link to your email address to complete the authentication of your account identity, create, activate and manage your account, including verifying your identity and ensuring account security. If you cannot complete the verification by yourself, you can contact us to help activate your account.
+
+**(b)** **Third-Party Account Information**
+
+If you invite a third party to bind your account to view your blood glucose data and related reports, we will collect the **third-party account** in order to identify the bound object.
+
+**(c) Personal Profile**
+
+If you fill in your personal profile, we may collect your **gender, birthday, height, weight, type of diabetes** to better analyze your blood glucose level. In addition, you can customize your profile photo, and we may collect your uploaded photo for profile setting.
+
+**(d) Blood Glucose Information**
+
+While you are wearing this product, we will collect your **blood glucose data** continuously for the purpose of recording and analyzing your blood glucose level.
+
+**(e) Event Record**
+
+We may collect the event (including basic insulin, prandial insulin, GLP-1RA, oral medicine, diet, exercise) recorded by you in the App to better analyze your blood glucose change levels.
+
+2.1.2 Data Collected Automatically
+
+In order to ensure the consistency of this App and provide you with services that better meet your needs, we may collect:
+
+**(a) Log Information**
+
+We need to keep the necessary logs in order to comply with the applicable GDPR and related laws.
+
+**(b) Device and Network Information**
+
+We will collect data of the device you use according to the specific permissions you explicitly agree to open when installing and using the App, to provide corresponding services:
+
+ 
+
+| **Device Permissions**  **have been Obtained**       | **Information Collected**                                    | **Purpose of Collection**                                    |
+| ---------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| Camera, Flashlight                                   | Available or not                                             | Upload photo                                                 |
+| Front-desk Location  Background Location             | ACCESS COARSE LOCATION   ACCESS FINE LOCATION  ACCESS BACKGROUND LOCATION | We don't use the collected  location information. The location permission of users of Android 13 and  previous versions would be turned on by default at the same time when turning  on Bluetooth, the users of after Android 13 and IOS do not turn on location  permission and no location data collection. |
+| Bluetooth                                            | Available or not                                             | Check whether data can be  transmitted                       |
+| Storage                                              | Storage Information                                          | Read the information of the storage space or store  information in storage space |
+| Network                                              | Available or not                                             | Check whether the network environment meets the use  conditions of products or services |
+| Vibrate                                              | Available or not                                             | To alert users of events                                     |
+| Notification                                         | Available or not                                             | Check whether notification  can be sent to the user          |
+| Modify configuration  （such  as language, keyguard) | Configuration setting  information                           | Determine under what  configuration to provide products or services |
+
+ 
+
+2.2 How we use your personal data
+
+**We will use your data in accordance with the purposes and methods disclosed in this Policy**, and if we need to change the above purposes and types of data, or if we use the data for other purposes not specified in this Policy, or use the data collected for specific purposes for other purposes, we will obtain your explicit consent in advance as required by related personal data protection laws.
+
+ 
+
+**3. How to Share and Transfer Personal Data**
+
+3.1 We will not share your personal data with other organizations and individuals except in the following circumstances:
+
+**(a) Sharing by companies within the company group:** After obtaining your explicit consent, we may share your personal data with companys within company group as data processors when it is necessary for the relevant entities according to their functions, and ensure the security of personal data through secure transmission and division of authority.
+
+**(b)** **Sharing with distributors:** If you feedback the possible problems of the product to distributors for support, we will reply to you through the original channel after troubleshooting the problems. This process may involve us sharing your personal data with distributors, and we will take access control and other means to ensure the safety of personal data.
+
+**(c) Sharing in the Event of a Merger or Division of a Company**：In the event of a merger, acquisition or bankruptcy liquidation between us and another legal entity, or other circumstances involving a merger, acquisition or bankruptcy liquidation, if the transfer of personal data involved, we will require the new organization holding your personal data to continue to be bound by this Policy and obtain your explicit consent again.
+
+3.2 We provide you with the option to transfer your personal data：
+
+**(a) Transferring to Bound Users through "Follow"**: If you use the "Fllow" function of the App, after you provide the recipient account, we will transmit your blood glucose data to the third-party user bound to you through secure transmission based on your request, and you should confirm the identity of the third party and whether the account is accurate before initiating the sharing.
+
+**(b) Transferring to glooko**：In order to provide you the blood glucose analysis report that meets glooko's standards, we will share your information with glooko in a secure manner based on your request after you visit glooko website through the App. For the subsequent processing of your personal data, please refer to glooko website.
+
+3.3 Due to global data management, these recipients may be located in countries other than the country in which the personal data was originally collected. These countries may not have the same data protection laws as the country in which you initially provided the data. **When we transfer your personal data to recipients in other countries, we will implement appropriate safeguards to ensure an adequate level of data protection under applicable law.** This may include selecting partners located in countries that are recognized as providing an adequate level of data protection and, where applicable, implementing safeguards in accordance with standard data protection clauses, such as the European Commission's Standard Contractual Clauses.
+
+**3.4 We will sign strict _Confidentiality Agreement and Data Protection Agreement_ with the receivers, and require them to process your personal data in accordance with laws, this Policy and take any necessary security measures.**
+
+ 
+
+**4. Retention Period of Personal Data**
+
+We will retain your personal data for the period necessary to provide you with services, however, if laws and regulations provide otherwise for the retention period, you agree to retain it for a longer period, ensure the safety and quality of services, achieve the purpose of dispute resolution, and it is technically difficult to achieve it, we will extend the retention period after the expiration of the aforesaid retention period, in accordance with the law, in accordance with the agreement or within a reasonable range. After the retention period has expired, we will delete or anonymize your personal data in accordance with the statutory provisions.
+
+ 
+
+**5.** **How to Protect the Security of Personal Data**
+
+5.1 We take the security of your personal data very seriously. In order to ensure the security of your personal data, we have taken appropriate data security protection measures to protect your personal data from unauthorized access, use, modification, public disclosure, damage or loss. For example:
+
+**(a) Ensure the security of personal information from many aspects such as security management organization and policy.**
+
+**(b) Implement security management measures such as database EBS snapshot strategy and status alarm strategy to effectively protect the integrity and security of personal data.**
+
+**(c) Implement data authority management for employees, and gradually establish a data classification and grading system to ensure that only authorized personnel can access personal data;**
+
+**(d) Implement strict _Confidentiality Management_ for personnel involved in data use and security management, and regularly carry out training related to data security protection.**
+
+5.2 In the unfortunate event of a personal data security incident (such as unauthorized access, use, modification, public disclosure, damage or loss), we will promptly inform you of the basic situation and possible impact of the security incident, the measures we have taken or will take to deal with it, the suggestions you can take to prevent and reduce the risk independently, and the remedial measures for you in accordance with the requirements of laws and regulations. When it is difficult to notify the personal data subject one by one, we will make an announcement in a reasonable and effective manner.
+
+5.3 At the same time, we will report the handling situation of personal data security incidents as soon as possible in accordance with the requirements of the regulatory authorities.
+
+5.4 If our products and services cease to operate, we will take reasonable steps to protect the security of your personal data, including promptly stopping activities that collect data. Notification of cessation of operation will be notified in the form of a notice or announcement on a case-by-case basis, and the stored personal data will be deleted or anonymized.
+
+ 
+
+**6. Protection of Minors' Personal Data**
+
+We take the protection of minor's information very seriously. **Please be aware that our products and services are only intended for adults over the age of 18, minors under 18 should not use this product.** If you accidentally use this product on a minor under 18, please immediately notify us to take reasonable steps to delete the relevant personal data. If we become aware that we have collected personal data from a minor under 18 without the authorization of parent or guardian, we will take reasonable steps to delete it as soon as possible.
+
+ 
+
+**7.** **Your Privacy Rights**
+
+7.1 We will strive to safeguard your rights in our personal data processing activities, including but not limited to:
+
+**(a) Right of Access**
+
+Request access to the personal data we hold about you. Your request should include a detailed and accurate description of the personal data you wish to access.
+
+**(b) Right to Rectification**
+
+Request to correct data that you believe is inaccurate or incomplete.
+
+**(c) Right to Restriction of Processing**
+
+Ask us to limit or restrict our use of your personal data according to your legal requirements and specific circumstances.
+
+**(d) Right to Data Portability**
+
+Ask us to offer the personal data you have provided to us in a structured, commonly used, machine-readable and reasonable format and, where technically feasible, to transfer the data to other entity. This right only applies to providing us with your personal data with your consent or as a party to the contract.
+
+**(e) Withdrawal of Consent**
+
+Withdraw your consent to the use of your personal data that you have previously provided to us. If you do so, this will not affect the lawfulness of the personal data we processed before you withdraw your consent.
+
+**(f) Right to Erasure**
+
+Request us to delete your personal data. Please note that we may not be able to delete all your personal data. In this case, we will clearly tell you the reason and take appropriate measures to protect your personal data and ensure that it will not be used again.
+
+**(g) Right to Complaint**
+
+If you have any suggestions on our protection of your privacy rights, you can contact us directly to feedback, and you also have the right to complain to the supervisory authority.
+
+7.2 If you wish to exercise your rights, please contact us as specified in the "**How to Contact Us**" section below. We may ask you to confirm your identity before we process your request.
+
+7.3 Respond to your request
+
+We will respond to your request within 1 calendar month. If you are not satisfied with our response, you can continue to contact us through the contact information described in this Policy.
+
+ 
+
+**8.** **How to Contact Us**
+
+8.1 If you have any questions or suggestions about the content of this Policy, or wish to exercise your rights or have other matters, you can contact Customer Service Center in **helpdesk@yuyue.com.cn** or contact Data Protection Officer in **zhangxiaoyu@yuyue.com.cn** by email. You can also write to the following address: 
+
+Data Protection Officer 
+
+Zhejiang POCTech Co.,Ltd.
+
+No.1633 Hongfeng Road 
+
+Building 11 & 12
+
+Huzhou City 
+
+Zhejiang
+
+313000 
+
+China
+
+8.2 We have an Europe representative: 
+
+Representative name: Metrax GmbH 
+
+Representative address: Rheinwaldstr. 22, 78628 Rottweil, Germany
+
+ 
+
+**9.** **Update the Privacy Policy**
+
+Our Privacy Policy may be updated periodically to reflect changes in the way we process personal data, and the updated time will be marked at the beginning of the Privacy Policy. We will not limit your rights under this Policy without your explicit consent. We will use reasonable efforts to prompt you to read the updated Privacy Policy.
